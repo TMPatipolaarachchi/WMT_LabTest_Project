@@ -27,6 +27,11 @@ const itemSchema = new mongoose.Schema(
       default: "",
       trim: true,
     },
+    materialType: {
+      type: String,
+      required: [true, "Material Type is required"],
+      trim: true,
+    },
   },
   { timestamps: true }
 );
