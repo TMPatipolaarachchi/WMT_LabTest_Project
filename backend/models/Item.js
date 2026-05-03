@@ -29,7 +29,8 @@ const itemSchema = new mongoose.Schema(
     },
     materialType: {
       type: String,
-      required: [true, "Material Type is required"],
+      required: false,
+      default: "Not specified",
       trim: true,
     },
   },
